@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.84071a5d.css",
+    "main.js": "/static/js/main.63be43a6.js",
+    "static/media/p4.jpg": "/static/media/p4.e8b09a4e116fc6b83956.jpg",
+    "static/media/p1.png": "/static/media/p1.07fd5582e6cf297d8580.png",
+    "static/media/c4.jpg": "/static/media/c4.5e3c296ed5cb52f54627.jpg",
+    "static/media/c3.jpg": "/static/media/c3.dd728b376e62c05bbfa1.jpg",
+    "static/media/c6.jpg": "/static/media/c6.b1303d79eca8cd2a8bce.jpg",
+    "static/media/c1.jpg": "/static/media/c1.ad5eddaf863c77cae6ee.jpg",
+    "static/media/c5.jpg": "/static/media/c5.749b9c1f3038cbf5afc8.jpg",
+    "static/media/c2.jpg": "/static/media/c2.54a80eb80cd77957f671.jpg",
+    "static/media/c8.jpg": "/static/media/c8.e7b1c42c695411ae786d.jpg",
+    "static/media/c10.jpg": "/static/media/c10.55e42ff095c002fa7b3e.jpg",
+    "static/media/c7.jpg": "/static/media/c7.9726938d66c6fbadb87a.jpg",
+    "static/media/c9.jpg": "/static/media/c9.6ab0da3140c259c00e84.jpg",
+    "static/media/p6.jpg": "/static/media/p6.0c1fe0a4068ed5f6e56c.jpg",
+    "static/media/k3.jpg": "/static/media/k3.93820f87a8ba0327ca1b.jpg",
+    "static/media/k4.jpg": "/static/media/k4.93820f87a8ba0327ca1b.jpg",
+    "static/media/k1.jpg": "/static/media/k1.d274d4ab717917167eb3.jpg",
+    "static/media/k2.jpg": "/static/media/k2.81c2760dc4f4c46cd2a6.jpg",
+    "static/media/p3.jpg": "/static/media/p3.dd61277449587d4f5d7e.jpg",
+    "static/media/p10.jpg": "/static/media/p10.5fe925d000a6dad1b67b.jpg",
+    "static/media/p7.jpg": "/static/media/p7.1037bc74e7ca6983e1d2.jpg",
+    "index.html": "/index.html",
+    "main.84071a5d.css.map": "/static/css/main.84071a5d.css.map",
+    "main.63be43a6.js.map": "/static/js/main.63be43a6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84071a5d.css",
+    "static/js/main.63be43a6.js"
+  ]
+}
